@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Titre et description pour Google -->
+  <title>Tom – sites web pour commerçants et artisans du Trégor</title>
+  <meta name="description" content="Création de sites vitrines simples, rapides et lisibles sur téléphone pour les commerçants et artisans de Lannion, Perros-Guirec, Trégastel et du Trégor.">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Données structurées : présentation de l'activité pour Google.
+       Pas d'adresse : tu te déplaces chez les clients (pas de local à afficher).
+       À compléter quand tu auras ton e-mail pro et ton adresse de site définitive. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Tom – sites web",
+    "description": "Création de sites vitrines pour commerçants et artisans du Trégor.",
+    "areaServed": ["Lannion", "Perros-Guirec", "Trégastel", "Trébeurden", "Pleumeur-Bodou", "Trégor"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ========== EN-TÊTE ========== -->
+  <header class="entete">
+    <div class="conteneur entete__ligne">
+      <a class="logo" href="#accueil">Tom <span>– sites web</span></a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="#demos">Démos</a></li>
+          <li><a href="#offres">Offres</a></li>
+          <li><a href="#methode">Méthode</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- ========== ACCUEIL ========== -->
+    <section id="accueil" class="accueil">
+      <div class="conteneur">
+        <!-- Le seul h1 de la page -->
+        <h1>Un site simple et clair pour votre commerce du Trégor</h1>
+        <p class="accroche">Je crée des sites vitrines rapides et lisibles sur téléphone pour les commerçants et artisans de Lannion, Perros-Guirec, Trégastel et alentours. Vos horaires, vos services et votre numéro, faciles à trouver.</p>
+        <div class="boutons">
+          <a class="bouton bouton--plein" href="#demos">Voir mes démos</a>
+          <a class="bouton bouton--contour" href="#contact">Me contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DÉMOS ========== -->
+    <section id="demos" class="section">
+      <div class="conteneur">
+        <h2>Mes sites de démonstration</h2>
+        <p class="intro">Deux commerces fictifs, pour vous montrer à quoi peut ressembler votre site. Les vrais sites utilisent vos propres photos et informations.</p>
+
+        <ul class="demos">
+          <!-- Démo 1 : boulangerie (formule Essentiel) -->
+          <li class="demo">
+            <img src="images/demo-boulangerie.webp" width="800" height="500" loading="lazy"
+                 alt="Capture d'écran de la démo : page d'accueil d'une boulangerie fictive, tons crème et brun">
+            <div class="demo__texte">
+              <span class="etiquette">Formule Essentiel</span>
+              <h3>Le Fournil Imaginaire – boulangerie</h3>
+              <p>Une page : produits, horaires, adresse et bouton d'appel.</p>
+              <a class="bouton bouton--contour" href="https://demo-boulangerie.tomgomes91820.workers.dev/"
+                 target="_blank" rel="noopener">Voir la démo<span class="visuellement-cache"> boulangerie (nouvel onglet)</span></a>
+            </div>
+          </li>
+          <!-- Démo 2 : menuiserie (formule Vitrine).
+               Adresse à vérifier une fois la démo en ligne. -->
+          <li class="demo">
+            <img src="images/demo-menuiserie.webp" width="800" height="500" loading="lazy"
+                 alt="Capture d'écran de la démo : page d'accueil d'un menuisier fictif, tons bois et vert olive">
+            <div class="demo__texte">
+              <span class="etiquette">Formule Vitrine</span>
+              <h3>L'Établi Imaginaire – menuisier</h3>
+              <p>Trois pages : services, galerie de réalisations et formulaire de demande de devis.</p>
+              <a class="bouton bouton--contour" href="https://demo-menuiserie.tomgomes91820.workers.dev/"
+                 target="_blank" rel="noopener">Voir la démo<span class="visuellement-cache"> menuisier (nouvel onglet)</span></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== OFFRES ET TARIFS (repris du document du projet) ========== -->
+    <section id="offres" class="section section--ecume">
+      <div class="conteneur">
+        <h2>Offres et tarifs</h2>
+        <p class="intro">Des prix fixes, annoncés à l'avance. Paiement : 30 % à la signature du devis, le reste à la mise en ligne.</p>
+
+        <ul class="offres">
+          <li class="offre">
+            <h3>Essentiel</h3>
+            <p class="offre__prix">250 à 300 €</p>
+            <p class="offre__delai">Délai : 1 semaine</p>
+            <ul>
+              <li>1 page : présentation, services, horaires, plan, contact</li>
+              <li>Fiche Google Maps créée ou complétée</li>
+            </ul>
+          </li>
+          <li class="offre">
+            <h3>Vitrine</h3>
+            <p class="offre__prix">450 à 600 €</p>
+            <p class="offre__delai">Délai : 2 semaines</p>
+            <ul>
+              <li>3 à 5 pages</li>
+              <li>Galerie photos</li>
+              <li>Formulaire de contact</li>
+              <li>Fiche Google Maps</li>
+            </ul>
+          </li>
+          <li class="offre">
+            <h3>Petites modifications</h3>
+            <p class="offre__prix">15 à 20 €</p>
+            <p class="offre__delai">Par modification, sous 48 h, ou 15 € par mois</p>
+            <ul>
+              <li>Changer des horaires, des textes ou des photos</li>
+            </ul>
+          </li>
+        </ul>
+
+        <!-- [À COMPLÉTER après création de la micro-entreprise] : ajouter « TVA non applicable, art. 293 B du CGI » -->
+        <p class="note">Le nom de domaine (votre adresse www, environ 10 à 15 € par an) est acheté à votre nom et reste à votre charge. L'hébergement du site est gratuit.</p>
+      </div>
+    </section>
+
+    <!-- ========== MÉTHODE : 4 étapes ========== -->
+    <section id="methode" class="section">
+      <div class="conteneur">
+        <h2>Comment ça se passe</h2>
+        <ol class="etapes">
+          <li><strong>On se rencontre</strong> Je passe vous voir, on note ensemble vos horaires, vos services et vos photos.</li>
+          <li><strong>Deux propositions</strong> Je vous montre deux styles, vous choisissez celui qui vous ressemble.</li>
+          <li><strong>Création et relecture</strong> Je crée le site, vous vérifiez chaque information avant la mise en ligne.</li>
+          <li><strong>Mise en ligne</strong> Le site et votre fiche Google Maps sont publiés. Je vous explique tout.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== ENGAGEMENTS (règles d'honnêteté du projet) ========== -->
+    <section class="section section--fonce" aria-labelledby="titre-engagements">
+      <div class="conteneur">
+        <h2 id="titre-engagements">Mes engagements</h2>
+        <ul class="engagements">
+          <li>Un site rapide, lisible sur téléphone, avec vos vraies informations.</li>
+          <li>Vous restez propriétaire : le nom de domaine et les comptes sont à votre nom.</li>
+          <li>Aucun faux contenu : pas d'avis inventés, pas de photos d'un autre commerce.</li>
+          <li>Pas de fausse promesse : personne ne peut garantir la première place sur Google.</li>
+          <li>Je travaille avec l'aide d'une intelligence artificielle (Claude) pour écrire le code et les textes. Je vérifie tout et j'en reste responsable.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== QUI SUIS-JE + CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="conteneur">
+        <h2>Qui suis-je ?</h2>
+        <!-- Texte à relire et adapter : c'est ta présentation, mets-y tes mots -->
+        <p>Je m'appelle Tom [À COMPLÉTER : nom de famille], je suis étudiant à l'IUT de Lannion. Je crée des sites vitrines pour les commerces du Trégor en parallèle de mes études.</p>
+
+        <h2>Me contacter</h2>
+        <!-- Pas de formulaire ici : pas de données personnelles collectées -->
+        <ul class="contact__liste">
+          <li>Téléphone : <a href="tel:+33000000000">[À COMPLÉTER : ton numéro]</a></li>
+          <li>E-mail : <a href="mailto:adresse@example.com">[À COMPLÉTER : ton e-mail pro]</a></li>
+        </ul>
+        <p>Je me déplace à Lannion, Perros-Guirec, Trégastel, Trébeurden et dans tout le Trégor.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="pied">
+    <div class="conteneur">
+      <p>© 2026 Tom – sites web</p>
+      <p><a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,383 @@
+/* =========================================================
+   style.css – Page « Tom – sites web »
+   Style sobre : blanc, bleu mer, touche sable.
+   Méthode « mobile d'abord » : base pour téléphone,
+   puis @media pour tablette et PC.
+   ========================================================= */
+
+/* ---------- 1. Variables ---------- */
+:root {
+  --blanc: #ffffff;
+  --ecume: #eef5f7;        /* fond des sections claires */
+  --mer: #0d5c75;          /* couleur principale : boutons, liens (contraste élevé sur blanc) */
+  --mer-fonce: #0a3442;    /* fond des sections foncées */
+  --sable: #f2c879;        /* accent décoratif */
+  --encre: #1c2530;        /* texte principal */
+  --gris: #4a5560;         /* texte secondaire (contraste suffisant sur blanc) */
+  --police: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --arrondi: 12px;
+}
+
+/* ---------- 2. Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--police);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--encre);
+  background: var(--blanc);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  margin: 0 0 .6em;
+}
+
+a {
+  color: var(--mer);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--sable);
+  outline-offset: 3px;
+}
+
+.conteneur {
+  width: min(100% - 2rem, 1050px);
+  margin-inline: auto;
+}
+
+.section {
+  padding: 3.5rem 0;
+}
+
+.section--ecume {
+  background: var(--ecume);
+}
+
+.intro {
+  margin-top: -.3em;
+  margin-bottom: 2rem;
+  color: var(--gris);
+  max-width: 60ch;
+}
+
+/* Texte lu par les lecteurs d'écran mais invisible à l'écran */
+.visuellement-cache {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.lien-evitement {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--mer-fonce);
+  color: var(--blanc);
+  padding: .5rem 1rem;
+  z-index: 10;
+}
+.lien-evitement:focus {
+  left: 1rem;
+}
+
+/* ---------- 3. En-tête ---------- */
+.entete {
+  background: var(--blanc);
+  border-bottom: 1px solid #d5e2e7;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.entete__ligne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .8rem 0;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--encre);
+  text-decoration: none;
+}
+.logo span {
+  color: var(--mer);
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem;
+  margin: 0;
+  padding: 0;
+}
+.menu a {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--encre);
+  padding: .4rem 0;
+}
+.menu a:hover {
+  color: var(--mer);
+  text-decoration: underline;
+}
+
+/* ---------- 4. Boutons ---------- */
+.boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem;
+  margin-top: 1.5rem;
+}
+
+.bouton {
+  display: inline-block;
+  padding: .85rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  border: 2px solid var(--mer);
+  transition: transform .15s;
+}
+.bouton:hover {
+  transform: translateY(-2px);
+}
+.bouton--plein {
+  background: var(--mer);
+  color: var(--blanc);
+}
+.bouton--contour {
+  background: transparent;
+  color: var(--mer);
+}
+
+/* ---------- 5. Accueil ---------- */
+.accueil {
+  padding: 3rem 0;
+  background: linear-gradient(180deg, var(--ecume), var(--blanc));
+}
+.accueil h1 {
+  font-size: clamp(2rem, 6vw, 3rem);
+  max-width: 20ch;
+}
+.accroche {
+  font-size: 1.15rem;
+  max-width: 50ch;
+}
+
+/* ---------- 6. Cartes des démos ---------- */
+.demos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.demo {
+  background: var(--blanc);
+  border: 1px solid #d5e2e7;
+  border-radius: var(--arrondi);
+  overflow: hidden;
+}
+.demo img {
+  border-bottom: 1px solid #d5e2e7;
+}
+.demo__texte {
+  padding: 1.2rem 1.4rem 1.5rem;
+}
+.demo__texte p {
+  margin: 0 0 .8rem;
+}
+.etiquette {
+  display: inline-block;
+  background: var(--ecume);
+  color: var(--mer-fonce);
+  font-size: .85rem;
+  font-weight: 700;
+  padding: .15rem .6rem;
+  border-radius: 999px;
+  margin-bottom: .6rem;
+}
+
+/* ---------- 7. Offres ---------- */
+.offres {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.offre {
+  background: var(--blanc);
+  border-radius: var(--arrondi);
+  border-top: 5px solid var(--mer);
+  padding: 1.5rem;
+  box-shadow: 0 4px 14px rgba(10, 52, 66, .08);
+}
+.offre__prix {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--mer);
+  margin: 0 0 .2rem;
+}
+.offre__delai {
+  color: var(--gris);
+  margin: 0 0 1rem;
+}
+.offre ul {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+.note {
+  font-size: .95rem;
+  color: var(--gris);
+  margin-top: 1.5rem;
+}
+
+/* ---------- 8. Étapes ---------- */
+.etapes {
+  counter-reset: etape;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.2rem;
+}
+.etapes li {
+  counter-increment: etape;
+  position: relative;
+  padding-left: 3.4rem;
+}
+.etapes li::before {
+  content: counter(etape);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--mer);
+  color: var(--blanc);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+.etapes strong {
+  display: block;
+}
+
+/* ---------- 9. Engagements (fond foncé) ---------- */
+.section--fonce {
+  background: var(--mer-fonce);
+  color: var(--blanc);
+}
+.section--fonce h2 {
+  color: var(--sable);
+}
+.section--fonce a {
+  color: var(--blanc);
+}
+
+.engagements {
+  display: grid;
+  gap: .8rem;
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+/* ---------- 10. Contact ---------- */
+.contact__liste {
+  list-style: none;
+  padding: 0;
+  font-size: 1.15rem;
+}
+.contact__liste li {
+  margin-bottom: .5rem;
+}
+
+/* ---------- 11. Pied de page ---------- */
+.pied {
+  background: var(--ecume);
+  padding: 1.5rem 0;
+  font-size: .9rem;
+  text-align: center;
+}
+.pied p {
+  margin: .3rem 0;
+}
+
+/* ---------- 12. Page mentions légales ---------- */
+.page-texte {
+  padding: 2.5rem 0 3.5rem;
+  max-width: 760px;
+}
+.page-texte h2 {
+  margin-top: 2rem;
+  font-size: 1.3rem;
+}
+
+/* ---------- 13. Tablette (≥ 700 px) ---------- */
+@media (min-width: 700px) {
+  .demos {
+    grid-template-columns: 1fr 1fr;
+  }
+  .offres {
+    grid-template-columns: 1fr 1fr;
+  }
+  .etapes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ---------- 14. Ordinateur (≥ 960 px) ---------- */
+@media (min-width: 960px) {
+  .accueil {
+    padding: 5rem 0;
+  }
+  .offres {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .etapes {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bouton {
+    transition: none;
+  }
+}
+
+/* Espace au-dessus d'un titre qui suit un paragraphe (section Contact) */
+p + h2 {
+  margin-top: 2rem;
+}
